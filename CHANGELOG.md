@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.14](https://github.com/anthony-spruyt/SunGather/compare/v3.0.13...v3.0.14) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update container image docker.io/astral/uv to v0.13.11 ([#513](https://github.com/anthony-spruyt/SunGather/issues/513)) ([823ed03](https://github.com/anthony-spruyt/SunGather/commit/823ed037f87e12af28a78507776aaefe735a4948))
+* **deps:** update container image python to 080b4f1 ([#518](https://github.com/anthony-spruyt/SunGather/issues/518)) ([be0a23f](https://github.com/anthony-spruyt/SunGather/commit/be0a23fd1f8aa64e0d6b43fc2c2e04d9c8898b4f))
+* **deps:** update container image python to f88d319 ([#516](https://github.com/anthony-spruyt/SunGather/issues/516)) ([0ce1409](https://github.com/anthony-spruyt/SunGather/commit/0ce1409c96982cf800a047bcd4a41cd4e992f38f))
+
 ## [3.0.13](https://github.com/anthony-spruyt/SunGather/compare/v3.0.12...v3.0.13) (2026-11-30)
 
 
