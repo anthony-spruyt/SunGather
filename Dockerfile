@@ -1,6 +1,6 @@
 FROM python:3.14@sha256:f88d3195d09491f6adcaa69117ef0b4aa7e54842fe3966399f0f496b21508437 AS builder
 
-COPY --from=docker.io/astral/uv:0.13.11@sha256:1ea230654c80de5037be1cee4885211349a1cbae3606d4d69c9bd975783759e1 /uv /usr/local/bin/uv
+COPY --from=docker.io/astral/uv:0.13.12@sha256:9a080616fc96583cc7014041433121eec66b0e00d255a25b4d9ba81397716fbb /uv /usr/local/bin/uv
 
 ENV UV_COMPILE_BYTECODE=1 \
     UV_LINK_MODE=copy \
