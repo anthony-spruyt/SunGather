@@ -1,4 +1,4 @@
-FROM python:3.14@sha256:f88d3195d09491f6adcaa69117ef0b4aa7e54842fe3966399f0f496b21508437 AS builder
+FROM python:3.14@sha256:bddb7a45c7db6e294c6b36f20c02c17189448bfba41b29b18fe713d86aff74e9 AS builder
 
 COPY --from=docker.io/astral/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af /uv /usr/local/bin/uv
 
