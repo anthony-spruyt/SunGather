@@ -1,5 +1,23 @@
 # Changelog
 
+## [3.0.14](https://github.com/anthony-spruyt/SunGather/compare/v3.0.13...v3.0.14) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#520](https://github.com/anthony-spruyt/SunGather/issues/520)) ([82c28d5](https://github.com/anthony-spruyt/SunGather/commit/82c28d5e167c607f1b5448ae361173172ac9d3a5))
+* **deps:** lock file maintenance ([#526](https://github.com/anthony-spruyt/SunGather/issues/526)) ([87ad4ff](https://github.com/anthony-spruyt/SunGather/commit/87ad4ffd525512ee19cb825fa557b40aab4942ee))
+* **deps:** update container image docker.io/astral/uv to v0.13.11 ([#513](https://github.com/anthony-spruyt/SunGather/issues/513)) ([823ed03](https://github.com/anthony-spruyt/SunGather/commit/823ed037f87e12af28a78507776aaefe735a4948))
+* **deps:** update container image docker.io/astral/uv to v0.13.12 ([#522](https://github.com/anthony-spruyt/SunGather/issues/522)) ([7a5819c](https://github.com/anthony-spruyt/SunGather/commit/7a5819cab6965a0d1ee4e3f4b6f73fa940940583))
+* **deps:** update container image docker.io/astral/uv to v0.13.13 ([#524](https://github.com/anthony-spruyt/SunGather/issues/524)) ([bd65881](https://github.com/anthony-spruyt/SunGather/commit/bd65881b31bd2c332c348668b40b44e12d77f6b7))
+* **deps:** update container image docker.io/astral/uv to v0.13.14 ([#532](https://github.com/anthony-spruyt/SunGather/issues/532)) ([0710a83](https://github.com/anthony-spruyt/SunGather/commit/0710a838257c257d4d5677cbaf801ae7d139fcc4))
+* **deps:** update container image docker.io/astral/uv to v0.13.15 ([#537](https://github.com/anthony-spruyt/SunGather/issues/537)) ([42ed3ab](https://github.com/anthony-spruyt/SunGather/commit/42ed3abb955c597203a0311b8ee5fdc5a95ab0dd))
+* **deps:** update container image python to 080b4f1 ([#518](https://github.com/anthony-spruyt/SunGather/issues/518)) ([be0a23f](https://github.com/anthony-spruyt/SunGather/commit/be0a23fd1f8aa64e0d6b43fc2c2e04d9c8898b4f))
+* **deps:** update container image python to 8548aab ([#535](https://github.com/anthony-spruyt/SunGather/issues/535)) ([062b9a2](https://github.com/anthony-spruyt/SunGather/commit/062b9a23a3ae1b363a345f370e58affd29167592))
+* **deps:** update container image python to bddb7a4 ([#528](https://github.com/anthony-spruyt/SunGather/issues/528)) ([6640646](https://github.com/anthony-spruyt/SunGather/commit/66406462b814203bcadbbf7990394ce0abc8420e))
+* **deps:** update container image python to f88d319 ([#516](https://github.com/anthony-spruyt/SunGather/issues/516)) ([0ce1409](https://github.com/anthony-spruyt/SunGather/commit/0ce1409c96982cf800a047bcd4a41cd4e992f38f))
+* **deps:** update container image python to fdf871d ([#529](https://github.com/anthony-spruyt/SunGather/issues/529)) ([fbd3006](https://github.com/anthony-spruyt/SunGather/commit/fbd300673c40768667f64ff53f40e725fca55a28))
+
 ## [3.0.13](https://github.com/anthony-spruyt/SunGather/compare/v3.0.12...v3.0.13) (2026-11-30)
 
 
