@@ -1,4 +1,4 @@
-FROM python:3.14@sha256:bddb7a45c7db6e294c6b36f20c02c17189448bfba41b29b18fe713d86aff74e9 AS builder
+FROM python:3.15@sha256:78fdee7f4025af531d8d25dc5712ad17d1e7db548185122a5d25b97af4178f8e AS builder
 
 COPY --from=docker.io/astral/uv:0.13.14@sha256:c27ad011934a5ce853963fef628d402706dac38f6621bf9ccdae416e8fb225e8 /uv /usr/local/bin/uv
 
@@ -17,7 +17,7 @@ COPY README.md LICENSE ./
 COPY src/ ./src/
 RUN uv sync --frozen --no-build --no-dev --no-editable
 
-FROM python:3.14-slim@sha256:8548aabd3961a19911cca28aabb3791b9301a018a99af27e5105b49db1b15b12
+FROM python:3.15-slim@sha256:82b100fe5a2c095d1a0fa420414f8a0aff2703543f886fa20938c1b75aceeb20
 
 # Nothing installs packages at runtime, so pip stays out of the image.
 # hadolint ignore=DL3027,DL3008
