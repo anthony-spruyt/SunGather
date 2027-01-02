@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.15](https://github.com/anthony-spruyt/SunGather/compare/v3.0.14...v3.0.15) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** lock file maintenance ([#552](https://github.com/anthony-spruyt/SunGather/issues/552)) ([3ee41db](https://github.com/anthony-spruyt/SunGather/commit/3ee41dbca2eba7aa480b56fe0b4360f1cf486107))
+* **deps:** update container image docker.io/astral/uv to v0.13.16 ([#542](https://github.com/anthony-spruyt/SunGather/issues/542)) ([d80c4ef](https://github.com/anthony-spruyt/SunGather/commit/d80c4efb83a955845a65b3b69bf478360fd5be2a))
+* **deps:** update container image docker.io/astral/uv to v0.13.17 ([#545](https://github.com/anthony-spruyt/SunGather/issues/545)) ([0fde028](https://github.com/anthony-spruyt/SunGather/commit/0fde028b441e45f1ec782d2ec48e0ecf9b57e718))
+* **deps:** update container image python to c0ef100 ([#550](https://github.com/anthony-spruyt/SunGather/issues/550)) ([599dfa1](https://github.com/anthony-spruyt/SunGather/commit/599dfa10ba69bc763027729c13318467e447a79d))
+
 ## [3.0.14](https://github.com/anthony-spruyt/SunGather/compare/v3.0.13...v3.0.14) (2026-12-22)
 
 
